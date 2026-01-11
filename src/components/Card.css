@@ -1,0 +1,122 @@
+.card-container {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card-container .card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    padding: 20px;
+    width: 100%;
+}
+
+.card-top-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.card-top-container .company-logo img{
+  width: 44px;
+  height: 44px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.card-top-container .bookmark {
+    font: 12px;
+    line-height: 15px;
+    padding: 8px 12px;
+    border: 1px solid #dadada;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.card-middle-container {
+  margin-bottom: 10px;
+}
+
+.card-middle-container .company-title {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.card-middle-container .company-title .title {
+    font-size: 18px;
+    line-height: 1.4;
+    font-weight: 600;
+    color: #000;
+}
+
+.card-middle-container .company-title .post-date {
+    font-size: 12px;
+    line-height: 15px;
+    color: #000;
+    opacity: .5;
+}
+
+.card-middle-container .role {
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.card-middle-container .job-type {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.card-middle-container .job-type .type {
+    font-size: 14px;
+    line-height: 17px;
+    padding: 8px 12px;
+    border: 1px solid #dadada;
+    border-radius: 8px;
+    background-color: #dadada;
+}
+
+.card-bottom-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 40px;
+}
+.card-bottom-container .pay-location .pay {
+    font-size: 18px;
+    line-height: 21px;
+    color: #000;
+    font-weight: 700;
+}
+
+.card-bottom-container .pay-location .location {
+    font-size: 14px;
+    line-height: 17px;
+    color: #000;
+    opacity: .5;
+}
+
+.apply-btn button{
+    padding: 12px 24px;
+    background-color: #000;
+    color: #fff;
+    font-size: 14px;
+    line-height: 17px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    border: 1px solid #000;
+    transition: all 0.3s ease;
+    font-weight: 600;
+}
+
+.apply-btn button:hover{
+    background-color: #fff;
+    color: #000;
+}
